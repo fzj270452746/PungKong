@@ -1,0 +1,6 @@
+framework module Pods_PungKong {
+  umbrella header "Pods-PungKong-umbrella.h"
+
+  export *
+  module * { export * }
+}
